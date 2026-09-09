@@ -32,6 +32,9 @@ My personal site and product playground — one Next.js 16 app with a lot going 
 ### [product-shots](https://github.com/rohankhullar24-oss/product-shots)
 **Finshots for Product Managers** — daily PM practice: bite-sized PM questions, curated news (AI, corporate, hiring), and weekly deep-dive articles, designed to sharpen product thinking one shot at a time.
 
+### [awesome-claude-skills](https://github.com/rohankhullar24-oss/awesome-claude-skills)
+A curated, browsable collection of Claude Skills — 25 original skills I've written (writing/editing tools, decision aids, content workflows) plus Anthropic's official public/example skills, all in one place with a page per skill.
+
 ## Selected case studies
 
 - 🏦 **AI-Powered Document Verification for Merchant Onboarding** — AI-driven KYC workflow, cut manual verification effort by 60% while strengthening fraud/RBI compliance controls
