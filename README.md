@@ -1,24 +1,32 @@
-# Hi, I'm Rohan 👋
+# Hi, I'm Rohan Khullar 👋
 
-I'm a Product Manager building AI-driven products and writing about how they get built.
+Product Manager · Growth &amp; Platform · AI &amp; Automation
 
-I write **[Product with Rohan](https://rohankhullar.substack.com)**, a newsletter that tears down real products — AI features, growth loops, pricing — using primary-source research instead of secondhand takes.
+I lead platform, growth, and automation products at scale — delivering measurable business impact through improved conversion, operational efficiency, and AI-led automation. Based in Gurugram, India.
 
 ## What I work on
 
-- 🤖 AI agents & agentic workflows — Claude-based tooling, MCP servers, multi-step automation
-- 📊 Product teardown & root-cause analysis — diagnosing why metrics move, not just reporting that they did
-- 🧪 Shipping small, real things fast — scripts, dashboards, internal tools — over slide decks
-- ✍️ Writing that's evidence-gated: claims backed by filings, docs, or data, not vibes
+- 📈 Growth & funnel optimization — conversion, activation, retention, experimentation
+- 🏗️ Platform products — workflow automation, self-service platforms, API integrations, internal tools
+- 🤖 AI agents & automation — LangGraph, LangChain, LLM workflows, prompt engineering
+- ✅ Fintech & compliance — RBI compliance & audit closure, KYC/onboarding funnels
 
-## About Me
+## Selected work
 
-- 📌 Product Manager with a background in fintech/payments (Airtel Payments Bank) — metrics-first, execution-heavy PM work
-- 📰 Writer of **Product with Rohan**, a weekly deep-dive newsletter on product strategy and AI
-- 🛠️ Building small AI-agent tooling and automations as part of my own workflow
-- 💬 Always happy to talk product, AI agents, or newsletter/writing systems — reach out
+- 🏦 **AI-Powered Document Verification for Merchant Onboarding** — AI-driven KYC workflow, cut manual verification effort by 60% while strengthening fraud/RBI compliance controls
+- 📊 **RE-KYC Funnel Improvement** — lifted conversion from 5% → 50%, cut shop-photo rejections from 50% → 2%
+- 🆔 **Aadhaar Onboarding Flow Enhancement** — face-auth, shop-photo fixes, API-based document verification; raised conversion from 50% → 73%
+- 🛠️ **IMS: End-to-End Device Ordering Platform** — self-serve ordering platform underpinning ~₹7 Cr in monthly GMV
+- 🎯 **Lead-Generation & Assignment Tool** — routes 25K leads/month into the onboarding funnel
+- 📉 **Retailer & Business KPI Visibility** — targeted retention of ~₹80 Cr out of ~₹200 Cr in at-risk retailer business
+
+I also build AI-directed side projects end-to-end (Claude-built apps, no manual code) — an Android reminders app, a used-car inspection co-pilot, a stock analyzer, and this profile's [portfolio site](https://productwithrohan.online/) itself.
+
+## Tools & platforms
+
+SQL · Power BI · Google Analytics · Jira · Figma · Claude · ChatGPT · Cursor · VS Code
 
 ## Find me
 
-- 🌐 Newsletter: [Product with Rohan](https://rohankhullar.substack.com)
+- 🌐 Portfolio: [productwithrohan.online](https://productwithrohan.online/)
 - 📧 rohankhullar24@gmail.com
