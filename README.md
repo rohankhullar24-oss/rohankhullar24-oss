@@ -9,7 +9,6 @@ I lead platform, growth, and automation products at scale — delivering measura
 - 📈 Growth & funnel optimization — conversion, activation, retention, experimentation
 - 🏗️ Platform products — workflow automation, self-service platforms, API integrations, internal tools
 - 🤖 AI agents & automation — LangGraph, LangChain, LLM workflows, prompt engineering, Claude-directed builds
-- ✅ Fintech & compliance — RBI compliance & audit closure, KYC/onboarding funnels
 
 ## 📌 Pinned
 
