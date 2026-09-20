@@ -38,7 +38,7 @@ A curated, browsable collection of Claude Skills — 25 original skills I've wri
 
 - 🏦 **AI-Powered Document Verification for Merchant Onboarding** — AI-driven KYC workflow, cut manual verification effort by 60% while strengthening fraud/RBI compliance controls
 - 📊 **RE-KYC Funnel Improvement** — lifted conversion from 5% → 50%, cut shop-photo rejections from 50% → 2%
-- 🆔 **Aadhaar Onboarding Flow Enhancement** — face-auth, shop-photo fixes, API-based document verification; raised conversion from 50% → 73%
+- 🆔 **Individual & Sole Proprietorship Shopkeeper Onboarding Journey** — face-auth, shop-photo fixes, API-based document verification; raised conversion from 50% → 73%
 - 🛠️ **IMS: End-to-End Device Ordering Platform** — self-serve ordering platform underpinning ~₹7 Cr in monthly GMV
 - 🎯 **Lead-Generation & Assignment Tool** — routes 25K leads/month into the onboarding funnel
 - 📉 **Retailer & Business KPI Visibility** — targeted retention of ~₹80 Cr out of ~₹200 Cr in at-risk retailer business
