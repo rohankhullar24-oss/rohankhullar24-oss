@@ -25,8 +25,19 @@ My personal site and product playground — one Next.js 16 app with a lot going 
 - **Android apps** (Gradle, shared `usage-core` library):
   - **Reminders** — alarm-style reminders + journal, grown into an **Auto Scheduler** (schedule SMS/WhatsApp/Telegram/Email/Calls, auto-reply, auto-forward, call forwarding, recipient lists & templates, full backup/cloud sync) and **Watch Sync** — verified working BLE sync to a Noise ColorFit Pulse 2 Max (pairing, notifications, heart rate), with a second watch protocol in progress
   - **Claude Limits** — a home-screen widget tracking Claude subscription usage windows
+  - **SMS Sorter** — an SMS inbox that sorts itself, with bill/trip reminders and a finance view (see below)
 
 **Stack:** Next.js 16, TypeScript, Tailwind v4, Supabase, Claude (Anthropic) API, Gemini API, Razorpay, Resend, Vercel, Kotlin/Gradle (Android)
+
+### [SMS Sorter](https://github.com/rohankhullar24-oss/product-with-rohan/tree/master/sms-sorter-app)
+**An Android SMS inbox that files itself.** I built it to replace Microsoft SMS Organizer, which shuts down in January 2027.
+
+- Sorts messages into **Personal**, **Transactions** and **Promotions** using the TRAI sender suffix (`-P` / `-S` / `-T` / `-G`), with a text-based fallback
+- **Reminders** for bill due dates and IRCTC trips, a monthly **Finance** view of money in and out, and one-tap OTP copy
+- **Starred messages are safe**: deleting a conversation keeps them unless you choose otherwise
+- Works as a full default SMS app. Everything stays on the phone.
+
+**Stack:** Kotlin, Jetpack Compose, Material 3 · [Download the APK](https://github.com/rohankhullar24-oss/product-with-rohan/releases/download/sms-sorter-app-latest/SmsSorter.apk)
 
 ### [product-shots](https://github.com/rohankhullar24-oss/product-shots)
 **Finshots for Product Managers** — daily PM practice: bite-sized PM questions, curated news (AI, corporate, hiring), and weekly deep-dive articles, designed to sharpen product thinking one shot at a time.
